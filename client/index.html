@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Капибара под прикрытием</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="hud" hidden>
+  <div id="top"><span id="rd"></span><b id="clock"></b><span id="left"></span></div>
+  <div id="feed"></div>
+  <div id="cash"><b id="money"></b><div id="pays"></div></div>
+  <div id="vit"><span id="hp"></span><span id="vest"></span></div>
+  <div id="gun"><span id="gname"></span><b id="ammo"></b></div>
+  <div id="cross"><i></i><i></i><i></i><i></i></div>
+  <div id="hitm">✕</div>
+  <div id="scope"></div><div id="pain"></div>
+  <div id="tip"></div>
+  <div id="big"><b></b><span></span></div>
+  <div id="tags"></div>
+  <div id="board" hidden></div>
+</div>
+<div id="touch" hidden>
+  <div id="stick"><i></i></div>
+  <button data-k="fire">Огонь</button><button data-k="draw">Ствол</button><button data-k="run">Бег</button>
+  <button data-k="graze">Жевать</button><button data-k="sit">Сесть</button><button data-k="swap">Сменить</button><button data-k="reload">Заряд</button>
+  <button data-k="pause" aria-label="Пауза">II</button><button data-k="shop">Лавка</button>
+</div>
+<div id="shop" hidden>
+  <header><h2>Лавка</h2><span>До начала <b id="stime"></b></span><b id="smoney"></b></header>
+  <div id="goods"></div>
+  <footer><button id="sclose">Готово</button></footer>
+</div>
+<div id="menu">
+  <div class="card">
+    <h1>Капибара<br>под прикрытием</h1>
+    <p>В стаде сорок капибар. Шесть из них вооружены. Жуйте траву, не бегайте и вычислите остальных раньше, чем они вас.</p>
+    <label>Имя<input id="name" maxlength="16" autocomplete="off" placeholder="Капибара"></label>
+    <button id="solo" class="main">Играть против ИИ</button>
+    <div id="net"><label>Комната<input id="room" maxlength="12" autocomplete="off" placeholder="ОНСЭН"></label><button id="online">Играть по сети</button></div>
+    <div id="lan" hidden>
+      <button id="host">Создать игру по Wi-Fi</button><button id="find">Найти игру рядом</button>
+      <div id="found" hidden><p id="fnote">Ищу игры в вашей сети…</p><div id="flist"></div>
+        <div class="row"><label>Или адрес хозяина<input id="addr" inputmode="decimal" autocomplete="off" placeholder="192.168.1.5"></label><button id="dial">Войти</button></div></div>
+    </div>
+    <p id="note"></p>
+    <details><summary>Управление и правила</summary>
+      <ul id="keys"></ul>
+      <ul>
+        <li>Стрелять можно только с оружием наготове, и его видят все.</li>
+        <li>Выстрел без глушителя на секунду показывает вас всему парку.</li>
+        <li>Гражданская капибара: минус $300 и четыре секунды на виду.</li>
+        <li>Мандарины в траве можно съесть: плюс $100 за каждый.</li>
+        <li>В последние 30 секунд сирена время от времени выдаёт всех агентов.</li>
+      </ul>
+    </details>
+  </div>
+</div>
+<div id="pause" hidden><div class="card"><h2>Пауза</h2><p>Раунд при этом продолжается.</p><p id="where"></p><button id="resume" class="main">Продолжить</button><button id="quit">Выйти в меню</button></div></div>
+<script>/*JS*/</script>
+</body>
+</html>
